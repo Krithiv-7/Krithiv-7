@@ -9,7 +9,7 @@
 [![Portfolio](https://img.shields.io/badge/Portfolio-krithiv.dev-8B5CF6?style=for-the-badge&logo=firefoxbrowser&logoColor=white)](https://krithiv.dev)
 [![Email](https://img.shields.io/badge/Email-Say_Hello-06B6D4?style=for-the-badge&logo=gmail&logoColor=white)](mailto:me@krithiv.dev)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/krithiv)
-[![Discord](https://img.shields.io/badge/Discord-Join_Me-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/kriti)
+[![Discord](https://img.shields.io/badge/Discord-Join_Me-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/kelestia)
 
 </div>
 
