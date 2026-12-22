@@ -96,7 +96,7 @@ I'm **Krithiv** (or **Kriti**), a developer who loves turning ideas into actual,
 <div align="center">
 
 [![Website](https://img.shields.io/badge/Website-8B5CF6?style=for-the-badge&logo=firefoxbrowser&logoColor=white)](https://krithiv.dev)
-[![Blog](https://img.shields.io/badge/Blog-15171A?style=for-the-badge&logo=ghost&logoColor=white)](https://blog.krithiv.dev)
+[![Blog](https://img.shields.io/badge/Blog-15171A?style=for-the-badge&logo=ghost&logoColor=white)](https://blog.kelestia.party)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/krithiv_7)
 [![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/krithiv_7)
 [![Reddit](https://img.shields.io/badge/Reddit-FF4500?style=for-the-badge&logo=reddit&logoColor=white)](https://reddit.com/user/krithiv_7)
